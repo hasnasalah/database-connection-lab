@@ -12,7 +12,7 @@ the port and the creditential are handeled using dotenv file..
 ```bash
 # clone the repositry in local machine
 
-git clone https://github.com/hasnasalah/movie-finder-api
+git clone https://github.com/hasnasalah/database-connection-lab
 # Install dependencies:
 
 npm install express mongodb dotenv
